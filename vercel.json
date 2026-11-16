@@ -1,8 +1,1 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": null,
-  "installCommand": "",
-  "headers": [
-    { "source": "/data/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" }] }
-  ]
-}
+{"redirects": [{"source": "/:path*", "destination": "https://whositby.com/?utm_source=artcapitaldata", "permanent": true}]}

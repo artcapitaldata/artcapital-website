@@ -1,1 +1,11 @@
-{"framework": null, "installCommand": "", "redirects": [{"source": "/:path*", "destination": "https://whositby.com/?utm_source=artcapitaldata", "permanent": true}]}
+{
+  "framework": null,
+  "installCommand": "",
+  "redirects": [
+    {
+      "source": "/((?!artdealer(?:/|$)).*)",
+      "destination": "https://whositby.com/?utm_source=artcapitaldata",
+      "permanent": true
+    }
+  ]
+}
